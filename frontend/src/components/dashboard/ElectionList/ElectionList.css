@@ -84,7 +84,7 @@
 }
 
 /* Election title */
-#elections .election-card-content h3 {
+#elections .election-card-content h3{
     margin: 0 0 10px;
     color: #0f172a;
     font-size: 15px;
@@ -105,6 +105,8 @@
 
     display: -webkit-box;
     -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4; /* เปลี่ยนเป็น 5 ได้ถ้าอยากได้ 5 บรรทัด */
+    line-clamp: 4;
     overflow: hidden;
 }
 
